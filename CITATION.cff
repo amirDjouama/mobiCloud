@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "MobiCloud evaluation framework"
+abstract: >
+  Analytical models and simulations supporting the evaluation of
+  MobiCloud, a cooperative storage system for smartphone clusters.
+  Regenerates every table and figure labelled ANALYTICAL or SIMULATED
+  in the accompanying paper, and every figure labelled MEASURED from
+  the raw PeerSim result files.
+authors:
+  - family-names: Djouama
+    given-names: Amir
+    affiliation: "AI-Lab, ENSIA / ESST, Algiers, Algeria"
+  - family-names: Nemiri
+    given-names: Yasmine
+    affiliation: "ESST, Algiers, Algeria"
+  - family-names: Naoui
+    given-names: Tarek Anis
+    affiliation: "ESST, Algiers, Algeria"
+license: MIT
+version: 1.0.0
+date-released: 2026-08-27
