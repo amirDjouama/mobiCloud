@@ -9,7 +9,7 @@
 > **The code, simulations and raw measurements behind the revised
 > manuscript are at
 > [github.com/amirDjouama/mobicloud-pmc](https://github.com/amirDjouama/mobicloud-pmc),
-> archived at `doi:10.5281/zenodo.25432600`.** Go there for anything
+> archived at `doi:10.5281/zenodo.25466743`.** Go there for anything
 > that the revised paper reports.
 
 Reproducible evaluation artifact for **MobiCloud**, a cooperative storage
